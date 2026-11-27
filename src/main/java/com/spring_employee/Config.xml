@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+   <!-- p:id="2541" p:Address="Lucknow " p:name="Aditya" -->
+   <bean name="Employee" class="com.spring_employee.Emp">
+   <property name="id">
+   <value>2541</value>
+   </property>
+   
+   <property name="address">
+   <list>
+   <value>Lucknow</value>
+   <value>delhi</value>
+   </list>
+   </property>
+   
+   <property name="phNo">
+   <set>
+   <value>254111</value>
+   <value>255556</value>
+   <value>355555</value>
+   </set>
+   </property>
+   
+   <property name="skills">
+   <map>
+   <entry key="skill_1" value="JAVA"/>
+   <entry key ="skill_2" value ="SPRINGBOOT"/>
+   </map>
+   </property>
+   
+   <property name="property">
+   <props>
+   <prop key="usernme">Aditya2541</prop>
+   <prop key="Password">example-only</prop>
+   </props>
+   </property>
+   
+
+         
+</bean>
+   
+
+</beans>

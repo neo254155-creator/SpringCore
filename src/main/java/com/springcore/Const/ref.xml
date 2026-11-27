@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean name="role" class="com.springcore.Const.Job">
+        <constructor-arg value="Data Scientist"/>
+    </bean>
+
+    <bean name="Name" class="com.springcore.Const.construct">
+        <constructor-arg value="Aditya" type="String"/>
+        <constructor-arg value="19" type="int"/>
+        <constructor-arg value="CRUD app" type="String"/>
+        <constructor-arg ref="role"/>
+        <constructor-arg>
+            <list>
+                <value>1234</value>
+                <value>5678</value>
+                <value>0987</value>
+            </list>
+        </constructor-arg>
+    </bean>
+
+</beans>
